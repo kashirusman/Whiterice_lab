@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>White Rice Lab | AI Leadership for Organizations That Move First</title>
+<meta name="description" content="We don't train your team on AI. We redesign how your organization thinks, decides, and operates with it. Then we make it stick.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05060A;--bg2:#0B0D14;--bg3:#12141D;--bg4:#191C27;--text:#F2F2F5;--dim:#9CA0B8;--muted:#5C6080;--gold:#C9A84C;--glow:rgba(201,168,76,0.1);--gh:#DEBD5E;--blue:#3B82F6;--green:#10B981;--red:#FF6B6B;--sf:'Cormorant Garamond',Georgia,serif;--ss:'DM Sans',-apple-system,sans-serif}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:var(--ss);font-size:17px;line-height:1.7;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 48px;display:flex;justify-content:space-between;align-items:center;background:rgba(5,6,10,0.92);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,0.04)}
+.nl{font-family:var(--sf);font-size:24px;color:var(--text);text-decoration:none;font-weight:700}.nl span{color:var(--gold)}
+.nk{display:flex;gap:32px;align-items:center}.nk a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.3s}.nk a:hover{color:var(--text)}
+.nc{background:var(--gold)!important;color:var(--bg)!important;padding:10px 24px!important;border-radius:6px;font-weight:700!important}.nc:hover{background:var(--gh)!important}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 36px;border-radius:8px;text-decoration:none;font-weight:700;font-size:15px;transition:all 0.3s}
+.ba{background:var(--gold);color:var(--bg)}.ba:hover{background:var(--gh);transform:translateY(-2px);box-shadow:0 8px 30px var(--glow)}
+.bg{border:1px solid rgba(255,255,255,0.12);color:var(--text)}.bg:hover{border-color:var(--gold);color:var(--gold)}
+@keyframes fu{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.f1{opacity:0;animation:fu .8s ease .2s forwards}.f2{opacity:0;animation:fu .8s ease .5s forwards}.f3{opacity:0;animation:fu .8s ease .8s forwards}.f4{opacity:0;animation:fu .8s ease 1.1s forwards}
+.tag{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;text-align:center}
+.stitle{font-family:var(--sf);font-size:clamp(30px,4vw,44px);text-align:center;margin-bottom:8px;font-weight:700}
+.ssub{text-align:center;color:var(--dim);font-size:17px;max-width:600px;margin:0 auto 48px}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 48px 100px;max-width:920px;margin:0 auto;position:relative}
+.hero::after{content:'';position:absolute;top:-150px;right:-350px;width:700px;height:700px;background:radial-gradient(circle,var(--glow) 0%,transparent 60%);pointer-events:none}
+.htag{font-size:12px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.hero h1{font-family:var(--sf);font-size:clamp(40px,6vw,68px);line-height:1.1;margin-bottom:24px;font-weight:700}.hero h1 .d{color:var(--muted)}
+.hs{font-size:20px;color:var(--dim);max-width:660px;margin-bottom:12px;line-height:1.7}.hs strong{color:var(--text)}
+.hline{font-family:var(--sf);font-style:italic;font-size:22px;color:var(--gold);margin-bottom:40px}
+.hb{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:64px}
+.hst{display:flex;gap:52px}.hn{font-family:var(--sf);font-size:40px;line-height:1;font-weight:700}.hl{font-size:12px;color:var(--muted);margin-top:4px}
+
+.challenge{padding:100px 48px;text-align:center;max-width:800px;margin:0 auto}
+.challenge h2{font-family:var(--sf);font-size:clamp(28px,4vw,42px);line-height:1.3;margin-bottom:24px;font-weight:700}
+.cstats{display:flex;justify-content:center;gap:48px;margin:40px 0}
+.csn{font-family:var(--sf);font-size:48px;color:var(--gold);font-weight:700;line-height:1}.csl{font-size:14px;color:var(--dim);margin-top:4px;max-width:160px}
+.challenge p{color:var(--dim);font-size:18px}
+
+/* WHY NOW - urgent red accent */
+.whynow{padding:80px 48px;max-width:860px;margin:0 auto}
+.wn-card{background:linear-gradient(135deg,rgba(255,107,107,0.06) 0%,var(--bg3) 100%);border:1px solid rgba(255,107,107,0.12);border-radius:16px;padding:40px}
+.wn-title{font-family:var(--sf);font-size:28px;font-weight:700;margin-bottom:16px;color:var(--red)}
+.wn-points{list-style:none}.wn-points li{color:var(--dim);font-size:16px;padding:8px 0;display:flex;gap:10px;line-height:1.6}.wn-points li::before{content:'⚠';flex-shrink:0;font-size:14px}
+.wn-bottom{margin-top:20px;font-family:var(--sf);font-style:italic;font-size:20px;color:var(--text)}
+
+.lens{padding:100px 48px;max-width:1100px;margin:0 auto}
+.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lc{background:var(--bg3);border:1px solid rgba(255,255,255,0.05);border-radius:16px;padding:36px 28px;transition:all 0.4s;position:relative;overflow:hidden}
+.lc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.lc:nth-child(1)::before{background:var(--gold)}.lc:nth-child(2)::before{background:var(--blue)}.lc:nth-child(3)::before{background:var(--green)}
+.lc:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.1)}
+.lt{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.lc:nth-child(1) .lt{color:var(--gold)}.lc:nth-child(2) .lt{color:var(--blue)}.lc:nth-child(3) .lt{color:var(--green)}
+.ln{font-family:var(--sf);font-size:24px;margin-bottom:4px;font-weight:700}
+.lw{color:var(--gold);font-size:13px;font-weight:600;margin-bottom:16px}
+.ld{color:var(--dim);font-size:15px;line-height:1.6;margin-bottom:20px}
+.lp{list-style:none}.lp li{color:var(--dim);font-size:14px;padding:4px 0;display:flex;gap:8px}.lp li::before{content:'→';color:var(--gold);flex-shrink:0}
+
+/* EXPANSION */
+.expand{padding:40px 48px;max-width:860px;margin:0 auto;text-align:center}
+.expand-card{background:var(--bg3);border:1px solid rgba(201,168,76,0.12);border-radius:14px;padding:32px}
+.expand-card p{font-family:var(--sf);font-size:20px;line-height:1.5;color:var(--dim)}
+.expand-card strong{color:var(--gold)}
+
+.diff{padding:100px 48px;max-width:900px;margin:0 auto}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(255,255,255,0.04);border-radius:16px;overflow:hidden;margin-top:40px}
+.dc{padding:32px}.dc:nth-child(1){background:var(--bg3)}.dc:nth-child(2){background:var(--bg4)}
+.dl{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.dc:nth-child(1) .dl{color:var(--red)}.dc:nth-child(2) .dl{color:var(--gold)}
+.dp{list-style:none}.dp li{color:var(--dim);font-size:14px;padding:6px 0;display:flex;gap:8px}
+.dc:nth-child(1) .dp li::before{content:'✕';color:var(--red);font-size:12px;margin-top:2px}
+.dc:nth-child(2) .dp li::before{content:'✓';color:var(--gold);font-weight:bold}
+
+.method{padding:100px 48px;background:var(--bg2)}.mi{max-width:900px;margin:0 auto}
+.ms{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.mstep{background:var(--bg3);border:1px solid rgba(255,255,255,0.05);border-radius:14px;padding:28px 20px;text-align:center;position:relative}
+.mnum{font-family:var(--sf);font-size:36px;color:var(--gold);font-weight:700;margin-bottom:8px}
+.mname{font-family:var(--sf);font-size:18px;margin-bottom:8px;font-weight:600}
+.mdesc{color:var(--dim);font-size:13px;line-height:1.5}
+.marr{position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;z-index:2}
+
+/* AI COACHING PRODUCT */
+.aiprod{padding:60px 48px;max-width:860px;margin:0 auto}
+.aip-card{background:linear-gradient(135deg,rgba(201,168,76,0.06) 0%,var(--bg3) 100%);border:1px solid rgba(201,168,76,0.15);border-radius:16px;padding:36px;display:flex;gap:32px;align-items:center}
+.aip-icon{font-size:48px;flex-shrink:0}
+.aip-title{font-family:var(--sf);font-size:22px;font-weight:700;margin-bottom:8px}
+.aip-desc{color:var(--dim);font-size:15px;line-height:1.6}
+.aip-desc strong{color:var(--gold)}
+
+.founders{padding:100px 48px;max-width:1000px;margin:0 auto}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.fc{background:var(--bg3);border:1px solid rgba(255,255,255,0.05);border-radius:16px;padding:36px;text-align:center}
+.fp{width:160px;height:160px;border-radius:50%;object-fit:cover;margin:0 auto 20px;border:3px solid rgba(201,168,76,0.2)}
+.fn{font-family:var(--sf);font-size:24px;font-weight:700;margin-bottom:4px}
+.fr{color:var(--gold);font-size:13px;font-weight:600;margin-bottom:16px}
+.fb{color:var(--dim);font-size:15px;line-height:1.7;text-align:left}
+.fcon{text-align:center;margin:40px auto;font-family:var(--sf);font-style:italic;font-size:22px;color:var(--dim);max-width:600px}
+.fcon strong{color:var(--gold)}
+
+.proof{padding:100px 48px;background:var(--bg2)}.pi{max-width:860px;margin:0 auto}
+.pc{background:var(--bg3);border:1px solid rgba(255,255,255,0.05);border-radius:16px;padding:40px;margin-bottom:18px}
+.po{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.ph{font-family:var(--sf);font-size:24px;margin-bottom:14px;line-height:1.3;font-weight:700}
+.pp{width:100%;height:260px;object-fit:cover;border-radius:12px;margin-bottom:18px;border:1px solid rgba(255,255,255,0.05)}
+.pbo{color:var(--dim);font-size:16px;margin-bottom:22px;line-height:1.7}
+.pss{display:flex;gap:32px}.psn{font-family:var(--sf);font-size:28px;color:var(--gold);line-height:1;font-weight:700}.psl{font-size:12px;color:var(--muted);margin-top:4px}
+
+/* AGGREGATE NUMBERS */
+.agg{padding:80px 48px;text-align:center}
+.agg-grid{display:flex;justify-content:center;gap:64px;flex-wrap:wrap}
+.agg-item{text-align:center}
+.agg-num{font-family:var(--sf);font-size:52px;color:var(--gold);font-weight:700;line-height:1}
+.agg-label{font-size:14px;color:var(--dim);margin-top:6px;max-width:140px}
+
+.clients{padding:48px 48px;text-align:center;border-top:1px solid rgba(255,255,255,0.03);border-bottom:1px solid rgba(255,255,255,0.03)}
+.cl{font-size:12px;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+.clo{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-bottom:8px}.clo span{font-family:var(--sf);font-size:17px;color:var(--dim);opacity:0.5}
+.cl2{font-size:12px;color:var(--muted);margin-top:12px}
+
+.final{padding:120px 48px;text-align:center;position:relative}
+.final::before{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:600px;height:500px;background:radial-gradient(circle,var(--glow) 0%,transparent 60%);pointer-events:none}
+.final h2{font-family:var(--sf);font-size:clamp(32px,4.5vw,52px);margin-bottom:12px;position:relative;font-weight:700}.final h2 .d{color:var(--muted)}
+.final>p{color:var(--dim);font-size:19px;margin-bottom:12px;position:relative}
+.steps{display:flex;justify-content:center;gap:40px;margin-bottom:32px;position:relative}
+.step{text-align:center;max-width:200px}.step-num{font-family:var(--sf);font-size:32px;color:var(--gold);font-weight:700}.step-name{font-size:14px;font-weight:600;margin-bottom:4px}.step-desc{font-size:12px;color:var(--muted)}
+.urg{font-family:var(--sf);font-style:italic;color:var(--gold);font-size:17px;margin-bottom:36px;position:relative}
+.final .btn{position:relative}
+footer{padding:36px 48px;text-align:center;border-top:1px solid rgba(255,255,255,0.04)}footer p{color:var(--muted);font-size:13px}footer a{color:var(--gold);text-decoration:none}
+
+@media(max-width:768px){nav{padding:14px 20px}.nk{display:none}.hero{padding:100px 24px 60px}.hst{flex-wrap:wrap;gap:24px}.lg,.fg,.dg{grid-template-columns:1fr}.ms{grid-template-columns:1fr 1fr}.marr{display:none}.pss{flex-wrap:wrap;gap:16px}.clo{gap:16px}.steps{flex-direction:column;align-items:center}.agg-grid{gap:32px}.aip-card{flex-direction:column;text-align:center}.cstats{flex-direction:column;gap:24px}}
+</style>
+</head>
+<body>
+<nav><a href="#" class="nl">White Rice <span>Lab</span></a><div class="nk"><a href="#challenge">The Challenge</a><a href="#framework">Framework</a><a href="#team">Team</a><a href="#proof">Results</a><a href="https://calendly.com/kashirusman/ai-adoption-discovery-call" class="nc">Strategic Briefing</a></div></nav>
+
+<section class="hero">
+<div class="htag f1">White Rice Leadership Practice · 2026</div>
+<h1 class="f2">Your organization bought AI.<br><span class="d">Nobody changed.</span></h1>
+<p class="hs f3">We don't train your leadership on AI. We <strong>redesign how your organization thinks, decides, and operates</strong> with it. Then we make it stick. Using behavioral science, futures thinking, and hands-on AI immersion across every level of your organization.</p>
+<p class="hline f3">The leaders who move first build capabilities that compound. The leaders who wait inherit a gap that keeps widening.</p>
+<div class="hb f4"><a href="https://calendly.com/kashirusman/ai-adoption-discovery-call" class="btn ba">Book a Strategic Briefing →</a><a href="#framework" class="btn bg">See the Framework</a></div>
+<div class="hst f4"><div><div class="hn">20+</div><div class="hl">Years of Behavioural Science</div></div><div><div class="hn">200+</div><div class="hl">Leaders trained in AI</div></div><div><div class="hn">100%</div><div class="hl">Recommendation rate</div></div><div><div class="hn">3</div><div class="hl">AI agents in production</div></div></div>
+</section>
+
+<!-- CHALLENGE -->
+<section class="challenge" id="challenge">
+<h2>Your leaders know AI is a priority.<br>Few know what to actually do with it.</h2>
+<div class="cstats">
+<div><div class="csn">85%</div><div class="csl">of executives say AI will change their industry within 3 years</div></div>
+<div><div class="csn">&lt;20%</div><div class="csl">have a structured plan for leadership-level AI adoption</div></div>
+<div><div class="csn">$4.4T</div><div class="csl">annual value opportunity from AI in knowledge work (McKinsey)</div></div>
+</div>
+<p>Caught between pressure to act and no clear path forward. Your leaders attend AI demos, nod along, and go back to doing things the old way. The problem isn't awareness. It's the gap between knowing and doing.</p>
+</section>
+
+<!-- WHY NOW -->
+<section class="whynow">
+<div class="wn-card">
+<div class="wn-title">This is happening in your organization right now.</div>
+<ul class="wn-points">
+<li>Your employees are already using ChatGPT. Without guardrails. Confidential data, financial figures, and strategic plans are being pasted into AI tools with zero governance.</li>
+<li>Your competitors are training their leadership teams this quarter. The capability gap compounds every month you wait.</li>
+<li>Your board is asking about AI strategy. Your leadership team doesn't have a coherent answer yet.</li>
+<li>Individual experiments with AI are happening in silos. Without a framework, they never become organizational capability.</li>
+</ul>
+<p class="wn-bottom">Every week without a structured AI adoption framework increases your exposure and widens the gap.</p>
+</div>
+</section>
+
+<!-- THREE LENS -->
+<section class="lens" id="framework">
+<div class="tag">The Three-Lens Framework</div>
+<h2 class="stitle">One Organization. Three AI Programmes.</h2>
+<p class="ssub">A CEO's AI challenge is different from a manager's. A manager's is different from a field officer's. We design for each.</p>
+<div class="lg">
+<div class="lc"><div class="lt">Tier 01</div><div class="ln">Strategic AI</div><div class="lw">C-Suite, Executive Directors, HODs</div><div class="ld">AI for strategic decisions, board governance, and leading organizational transformation.</div><ul class="lp"><li>Board briefs: from 6 hours to 8 minutes</li><li>Cross-directorate intelligence synthesis</li><li>AI governance framework co-creation</li><li>90-day mentorship with leaderboard</li></ul></div>
+<div class="lc"><div class="lt">Tier 02</div><div class="ln">Functional AI</div><div class="lw">Chiefs, Deputy Chiefs, GMs</div><div class="ld">AI for team leadership, departmental workflows, and cascading AI practices to managers.</div><ul class="lp"><li>Department-specific AI use cases</li><li>Performance management with AI</li><li>Team adoption playbook design</li><li>Cross-functional AI sprint simulations</li></ul></div>
+<div class="lc"><div class="lt">Tier 03</div><div class="ln">Tactical AI</div><div class="lw">Officers, Managers, Staff</div><div class="ld">AI for daily tasks, personal productivity, and building individual AI habits at scale.</div><ul class="lp"><li>PACE prompting on real documents</li><li>Personal AI playbook creation</li><li>Tool stack matched to daily tasks</li><li>Accountability partners and tracking</li></ul></div>
+</div>
+</section>
+
+<!-- EXPANSION PATH -->
+<section class="expand">
+<div class="expand-card">
+<p>Most organizations start with <strong>Tier 1</strong> for 20-25 executives. Within 90 days, they deploy <strong>Tier 2</strong> for their managers. Within 6 months, <strong>Tier 3</strong> reaches the entire workforce. One relationship. Three programmes. <strong>Organization-wide transformation.</strong></p>
+</div>
+</section>
+
+<!-- DIFFERENT -->
+<section class="diff">
+<div class="tag">Why us</div>
+<h2 class="stitle">This is not another AI workshop.</h2>
+<p class="ssub">Your leaders have seen demos. This is the first time they'll use AI on their own work.</p>
+<div class="dg">
+<div class="dc"><div class="dl">Typical AI Workshop</div><ul class="dp"><li>AI overview and landscape lecture</li><li>Generic demo prompts ("write a poem")</li><li>One-size-fits-all agenda</li><li>Passive audience for 6+ hours</li><li>PDF handout they never open</li><li>"Any questions?" at the end</li><li>No follow-up after the room</li></ul></div>
+<div class="dc"><div class="dl">White Rice Lab</div><ul class="dp"><li>Context brief, then straight to doing</li><li>Leaders bring their real documents</li><li>Programme calibrated to your sector</li><li>60% hands-on with AI tools</li><li>Personal AI Playbook built live</li><li>Accountability partners from the room</li><li>90-day AI coaching after we leave</li></ul></div>
+</div>
+</section>
+
+<!-- METHOD -->
+<section class="method"><div class="mi">
+<div class="tag">The Method</div>
+<h2 class="stitle">Co-Create. Customise. Train. Sustain.</h2>
+<p class="ssub">We design with you, not for you. Every programme is bespoke to your sector, tools, and leadership cohort.</p>
+<div class="ms">
+<div class="mstep"><div class="mnum">00</div><div class="mname">Co-Creation</div><div class="mdesc">Map pain points with leadership. Run AI readiness diagnostic. Capture real workflows.</div><span class="marr">→</span></div>
+<div class="mstep"><div class="mnum">01</div><div class="mname">Customisation</div><div class="mdesc">Build sector-specific simulations. Design custom playbooks. Prepare tailored tool stack.</div><span class="marr">→</span></div>
+<div class="mstep"><div class="mnum">02</div><div class="mname">Training</div><div class="mdesc">Intensive hands-on immersion. Real documents, real decisions. Playbook assembly.</div><span class="marr">→</span></div>
+<div class="mstep"><div class="mnum">03</div><div class="mname">Mentorship</div><div class="mdesc">90-day AI coaching system. Progress tracking. Leaderboard. Monthly reviews. Certification.</div></div>
+</div>
+</div></section>
+
+<!-- AI COACHING PRODUCT -->
+<section class="aiprod"><div class="aip-card">
+<div class="aip-icon">🤖</div>
+<div><div class="aip-title">After we leave, the AI keeps coaching.</div>
+<p class="aip-desc">Our <strong>WhatsApp AI coaching system</strong> continues the mentorship after the training ends. Automated check-ins. Progress tracking against playbook commitments. Leaderboard across participants. <strong>No additional facilitator time required.</strong> Your leaders stay accountable for 90 days without us being in the room.</p></div>
+</div></section>
+
+<!-- FOUNDERS -->
+<section class="founders" id="team">
+<div class="tag">Your facilitators</div>
+<h2 class="stitle">Two decades of changing how humans behave.</h2>
+<div class="fg">
+<div class="fc"><img src="images/raheel.webp" alt="Raheel Waqar" class="fp"/><div class="fn">Raheel Waqar</div><div class="fr">CEO and Founder, White Rice Impact</div><p class="fb">AI leadership trainer, behavioural designer, and innovation strategist. 23+ years helping leaders and organizations reinvent how they work. Faculty at CELA (Central Eurasia Leadership Alliance). Credentials from Co-Active Training Institute, SUE Behavioural Design Academy, Design Thinkers Academy, and UPenn. Named Asia's Top 100 Entrepreneurs. Combines futures thinking, design thinking, and strategic foresight to help leaders cut through the noise and lead with clarity.</p></div>
+<div class="fc"><img src="images/usman.jpg" alt="Usman Zahid" class="fp"/><div class="fn">Usman Zahid</div><div class="fr">AI Adoption Strategist, Behavioural Designer, Leadership Trainer</div><p class="fb">While most AI consultants focus on tools, Usman focuses on why people don't use them. 19 years applying behavioural science for UNICEF, WHO, World Bank, IOM, and FAO. Certified Behavioural Designer. Built and deployed AI agents for his own team before bringing the methodology to clients. Closes the gap between having AI tools and actually using them.</p></div>
+</div>
+<p class="fcon"><strong>One sees where the organization needs to go.</strong> The other makes the humans get there.</p>
+</section>
+
+<!-- PROOF -->
+<section class="proof" id="proof">
+<div class="pi">
+<div class="tag">Track record</div>
+<h2 class="stitle">Proof. Not promises.</h2>
+
+<div class="pc">
+<div class="po">IOM Pakistan (UN Migration Agency)</div>
+<div class="ph">40+ organizational leaders trained. 100% recommended it.</div>
+<img src="images/usman-training.jpg" alt="Training IOM leaders" class="pp"/>
+<div class="pbo">Two cohorts of organizational leaders across Pakistan. AI-powered overnight content customization. Photographed participant charts, extracted insights, and built tailored materials for the next morning. By day three, participants called it "magic." We told them it was behavioral science.</div>
+<div class="pss"><div><div class="psn">4.5/5</div><div class="psl">Satisfaction</div></div><div><div class="psn">100%</div><div class="psl">Recommend</div></div><div><div class="psn">40+</div><div class="psl">Leaders trained</div></div></div>
+</div>
+
+<div class="pc">
+<div class="po">Hands-on Leadership Facilitation</div>
+<div class="ph">We don't lecture. We build with your team in the room.</div>
+<img src="images/raheel-training.jpg" alt="Raheel facilitating hands-on workshop" class="pp"/>
+<div class="pbo">Every session is designed around real documents, real decisions, and real organizational challenges. Leaders work with AI on their own tasks. By the end of the day, every participant has a completed deliverable, a personal AI playbook, and an accountability partner for the next 90 days.</div>
+<div class="pss"><div><div class="psn">60%</div><div class="psl">Hands-on time</div></div><div><div class="psn">100%</div><div class="psl">Leave with playbook</div></div><div><div class="psn">90 days</div><div class="psl">Post-training coaching</div></div></div>
+</div>
+</div></section>
+
+<!-- AGGREGATE NUMBERS -->
+<section class="agg">
+<div class="agg-grid">
+<div class="agg-item"><div class="agg-num">20+</div><div class="agg-label">Years of behavioural science methodology</div></div>
+<div class="agg-item"><div class="agg-num">200+</div><div class="agg-label">Leaders trained in AI adoption</div></div>
+<div class="agg-item"><div class="agg-num">3</div><div class="agg-label">AI agents built and running in production</div></div>
+<div class="agg-item"><div class="agg-num">100%</div><div class="agg-label">Recommendation rate from recent cohorts</div></div>
+</div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients">
+<div class="cl">Trusted by</div>
+<div class="clo"><span>UNICEF</span><span>WHO</span><span>World Bank</span><span>IOM</span><span>FAO</span><span>UNFPA</span></div>
+<div class="clo"><span>Jazz</span><span>Telenor</span><span>Mobilink Bank</span><span>Engro Group</span><span>ADB</span><span>EU</span></div>
+<div class="cl2">Executive programme design across Asia, Middle East, Africa, and North America</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+<h2>The leaders who move first<br><span class="d">build the future.</span></h2>
+<p>Everyone else inherits someone else's version of it.</p>
+<div class="steps">
+<div class="step"><div class="step-num">01</div><div class="step-name">Strategic Briefing</div><div class="step-desc">30-minute call to understand your cohort and priorities</div></div>
+<div class="step"><div class="step-num">02</div><div class="step-name">Bespoke Calibration</div><div class="step-desc">We tailor everything to your sector and tools</div></div>
+<div class="step"><div class="step-num">03</div><div class="step-name">Pilot Workshop</div><div class="step-desc">Run the programme. Gather feedback. Build momentum.</div></div>
+</div>
+<p class="urg">We take 2 enterprise clients per quarter. Q2 2026 has one slot remaining.</p>
+<a href="https://calendly.com/kashirusman/ai-adoption-discovery-call" class="btn ba">Book a Strategic Briefing →</a>
+</section>
+
+<footer><p>White Rice Lab · <a href="mailto:rwaqar@whitericelab.com">rwaqar@whitericelab.com</a> · <a href="https://whiterice15x.com">whiterice15x.com</a></p><p style="margin-top:6px">AI · Futures Foresight · Behaviour Change · Innovation</p></footer>
+</body></html>
